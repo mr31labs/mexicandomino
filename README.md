@@ -1,16 +1,63 @@
-# React + Vite
+# Mexican Dominoes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Game Screenshot](public/screenshot.svg)
 
-Currently, two official plugins are available:
+A modern, responsive web application for playing Mexican-style Dominoes. Built with React and Vite, featuring a sleek dark aesthetic, intelligent AI opponents, and classic game rules.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- **Classic Rules**: Implements standard Mexican Dominoes rules, including the 6-6 start and "Mexican Train" style blocking mechanics.
+- **Smart AI**: Challenge a computer opponent that calculates moves based on board state and probability.
+- **Premium Design**: Enjoy a polished visual experience with:
+  - Realistic black tiles with white pips
+  - Rich wooden background texture
+  - Smooth animations and transitions
+  - Responsive layout for various screen sizes
+- **Game Modes**:
+  - Single Player vs CPU
+  - Hotseat Multiplayer (Play with friends on the same device)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## How to Play
 
-## Expanding the ESLint configuration
+1.  **Objective**: Be the first player to empty your hand of domino tiles.
+2.  **Starting**: The game begins with the highest double (usually 6-6) placed in the center.
+3.  **Turns**:
+    - Players take turns matching one of their tiles to the open ends of the domino chains.
+    - If you cannot make a move, you must draw from the boneyard.
+    - If the boneyard is empty and you cannot move, you pass.
+4.  **Winning**: The round ends when a player plays their last tile. If the game is blocked (no moves possible), the player with the lowest total pip count wins.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation
+
+To run this project locally, you'll need [Node.js](https://nodejs.org/) installed.
+
+1.  Clone the repository:
+    ```bash
+    git clone git@github.com:mr31labs/mexicandomino.git
+    cd mexicandomino
+    ```
+
+2.  Install dependencies:
+    ```bash
+    npm install
+    ```
+
+## Running the Game
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open your browser and navigate to `http://localhost:5173` to start playing!
+
+## Technologies Used
+
+- **Frontend**: React, Vite
+- **Styling**: Vanilla CSS (Custom properties, Flexbox/Grid)
+- **Logic**: Custom JavaScript game engine with Minimax-inspired AI
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
